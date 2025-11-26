@@ -1,0 +1,4 @@
+#base "../../../../cfg/technohud-gr/th_damage.txt"
+#base "../../../../cfg/technohud-gr/th_last_damage.txt"
+
+#base "huddamageaccount_base.res"
